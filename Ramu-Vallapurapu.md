@@ -10,4 +10,7 @@
 ##### Successfully Implemented Job02. 
 ##### Created Method defination for Job03.
 ##### Successfully Implemented Job03.
-##### Successfully Executed with the following command ``` mvn compile exec:java -D exec.mainClass=nwmissouri.s2g2.vallapurapu.PageRankJobOneVallapurapu ```.
+##### Successfully Executed with the following command 
+```
+ mvn compile exec:java -D exec.mainClass=nwmissouri.s2g2.vallapurapu.PageRankJobOneVallapurapu 
+```
