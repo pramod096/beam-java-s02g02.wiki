@@ -4,6 +4,14 @@ Added voting page
 
 https://github.com/pramod096/beam-java-s02g02/commit/9ce5775b002abb14151a8f3675a5fcd27d22b3b5
 #### Monday, April 25 2022
+Update README.md
+
+https://github.com/pramod096/beam-java-s02g02/commit/563cbb08ba26e8e0cb7a32af377e8925e80042db
+#### Monday, April 25 2022
+Create README.md
+
+https://github.com/pramod096/beam-java-s02g02/commit/b905dd1c54ee821dac0870726d7feff5804f4f8c
+#### Monday, April 25 2022
 updated jobOneVemula and added methods to voting page and ranked page.
 
 https://github.com/pramod096/beam-java-s02g02/commit/322cad740495d8ca795ab4804d9e4e14aba872c9
